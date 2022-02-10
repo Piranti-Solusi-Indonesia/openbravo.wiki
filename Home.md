@@ -1,0 +1,20 @@
+# Selamat datang di wiki pelatihan openbravo!
+
+## Referensi untuk training pengembangan Openbravo
+
+* [Application dictionary](https://www.dropbox.com/s/zmpq9lf9wya41iw/TT1_Chapter_07_Application_Dictionary.pdf?dl=0)
+* [Reporting](https://www.dropbox.com/s/ghibt6teo4ft3v6/TT1_Chapter_08_Reporting.pdf?dl=0)
+* [Alert and Widget](https://www.dropbox.com/s/y67obtsuxbf9tjw/TT1_Chapter_09_Other_Interesting_Topics.pdf?dl=0)
+* [Advanced Application dictionary](https://www.dropbox.com/s/1jnhbpr5yti3ojg/05.%20TT2_Chapter_04_Advanced_AD.pdf?dl=0)
+* [Java DAL Process](https://www.dropbox.com/s/gjjw64mxtegvx4s/07.%20TT2_Chapter_06_Java_Processes_DAL.pdf?dl=0)
+* [Callout](https://www.dropbox.com/s/a8g2myueobq8r1x/08.%20TT2_Chapter_07_Callouts.pdf?dl=0)
+* [Evend Handler](https://www.dropbox.com/s/qx3vezqk3r0w8p6/09.%20TT2_Chapter_08_Event_Handlers.pdf?dl=0)
+* [Background process](https://www.dropbox.com/s/57n510otuasfkd4/10.%20TT2_Chapter_09_Background_Processes.pdf?dl=0)
+* [Web service](https://www.dropbox.com/s/rebndzmqvpaq65u/11.%20TT2_Chapter_10_Webservices.pdf?dl=0)
+* [Navigation and toolbar](https://www.dropbox.com/s/6ic2ev6wr2maaax/12.%20TT2_Chapter_11_Toolbar_and_Navigation_Bar.pdf?dl=0)
+* [Manual view](https://www.dropbox.com/s/5se1l5zrrd55lg3/13.%20TT2_Chapter_12_Manual_View.pdf?dl=0)
+
+## HRIS module from Zaien
+
+* [exported - old](https://www.dropbox.com/s/7519ozby451t22q/org.wirabumi.hris-1.0.48.obx?dl=0)
+* [zipped - new](https://www.dropbox.com/s/cfuy66gpvgspvh9/hris-module.zip?dl=0)
