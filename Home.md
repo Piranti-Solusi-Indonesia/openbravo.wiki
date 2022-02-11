@@ -1,6 +1,46 @@
-# Selamat datang di wiki pelatihan openbravo!
+# Daftar hadir training dan diskusi teknis
 
-## Referensi untuk training pengembangan Openbravo
+## Pelatihan
+| Tanggal     | Peserta | Catatan |
+| ----------- | ------- | ------- |
+| 14-02-2022  | <TBD>   | <TBD>   |
+
+## Sesi telekonferensi diskusi teknis
+
+### Minggu 1
+
+| Tanggal     | Jam Mulai | Jam Selesai | Durasi | Peserta | Catatan |
+| ----------- | ------- | ------- | ------- | ------- | ------- |
+| <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
+| <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
+| <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
+
+### Minggu 2
+
+| Tanggal     | Jam Mulai | Jam Selesai | Durasi | Peserta | Catatan |
+| ----------- | ------- | ------- | ------- | ------- | ------- |
+| <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
+| <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
+| <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
+
+### Minggu 3
+
+| Tanggal     | Jam Mulai | Jam Selesai | Durasi | Peserta | Catatan |
+| ----------- | ------- | ------- | ------- | ------- | ------- |
+| <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
+| <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
+| <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
+
+### Minggu 4
+
+| Tanggal     | Jam Mulai | Jam Selesai | Durasi | Peserta | Catatan |
+| ----------- | ------- | ------- | ------- | ------- | ------- |
+| <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
+| <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
+| <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
+
+
+# Referensi untuk training pengembangan Openbravo
 
 * [Application dictionary](https://www.dropbox.com/s/zmpq9lf9wya41iw/TT1_Chapter_07_Application_Dictionary.pdf?dl=0)
 * [Reporting](https://www.dropbox.com/s/ghibt6teo4ft3v6/TT1_Chapter_08_Reporting.pdf?dl=0)
@@ -14,7 +54,7 @@
 * [Navigation and toolbar](https://www.dropbox.com/s/6ic2ev6wr2maaax/12.%20TT2_Chapter_11_Toolbar_and_Navigation_Bar.pdf?dl=0)
 * [Manual view](https://www.dropbox.com/s/5se1l5zrrd55lg3/13.%20TT2_Chapter_12_Manual_View.pdf?dl=0)
 
-## HRIS module from Zaien
+# HRIS module from Zaien
 
 * [exported - old](https://www.dropbox.com/s/7519ozby451t22q/org.wirabumi.hris-1.0.48.obx?dl=0)
 * [zipped - new](https://www.dropbox.com/s/cfuy66gpvgspvh9/hris-module.zip?dl=0)
