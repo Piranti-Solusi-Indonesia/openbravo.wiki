@@ -3,7 +3,7 @@
 ## Pelatihan
 | Tanggal     | Peserta | Catatan |
 | ----------- | ------- | ------- |
-| 14-02-2022  | <TBD>   | <TBD>   |
+| 14-02-2022 11.300 WITA  | Jan, Wilbert, William   | <TBD>   |
 
 ## Sesi telekonferensi diskusi teknis
 
