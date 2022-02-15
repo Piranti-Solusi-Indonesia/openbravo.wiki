@@ -11,7 +11,7 @@
 
 | Tanggal     | Jam Mulai | Jam Selesai | Durasi | Peserta | Catatan |
 | ----------- | ------- | ------- | ------- | ------- | ------- |
-| <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
+| 15-02-2022  | 14:15 WITA   | <TBD>   | <TBD>   | bhm admin   | <TBD>   |
 | <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
 | <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
 
