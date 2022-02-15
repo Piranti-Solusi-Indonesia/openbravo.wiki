@@ -11,7 +11,7 @@
 
 | Tanggal     | Jam Mulai | Jam Selesai | Durasi | Peserta | Catatan |
 | ----------- | ------- | ------- | ------- | ------- | ------- |
-| 15-02-2022  | 14:15 WITA   | <TBD>   | <TBD>   | wilbert, jan | Pakai [modul penghitung pajak](https://gitlab.com/zaienaji/payroll), informasi tambahan pakai attribute set. |
+| 15-02-2022  | 14:15 WITA | 15:00 WITA | 45 min | wilbert, jan | Pakai [modul penghitung pajak](https://gitlab.com/zaienaji/payroll), informasi tambahan pakai attribute set. |
 | <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
 | <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
 
