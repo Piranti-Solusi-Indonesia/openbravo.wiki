@@ -11,7 +11,7 @@
 
 | Tanggal     | Jam Mulai | Jam Selesai | Durasi | Peserta | Catatan |
 | ----------- | ------- | ------- | ------- | ------- | ------- |
-| 15-02-2022  | 14:15 WITA | 15:00 WITA | 45 min | wilbert, jan | Perhitungan nominal Pph21 menggunakan [modul penghitung pajak](https://gitlab.com/zaienaji/payroll). Modul Pph21 belum termasuk csv untuk lapor pajak dan cetak SPT. Informasi tambahan pada karyawan dibuat menggunakan attribute set. Import data menggunakan [Pentaho Data Integration](pentaho-data-integration) |
+| 15-02-2022  | 14:15 WITA | 15:00 WITA | 45 min | wilbert, jan | <ul><li>Perhitungan nominal Pph21 menggunakan [modul penghitung pajak](https://gitlab.com/zaienaji/payroll).</li><li> Modul Pph21 belum termasuk csv untuk lapor pajak dan cetak SPT.</li><li> Informasi tambahan pada karyawan dibuat menggunakan attribute set.</li><li> Import data menggunakan [Pentaho Data Integration](pentaho-data-integration)</li><ul> |
 | <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
 | <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
 
