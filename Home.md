@@ -54,6 +54,7 @@
 * [Navigation and toolbar](https://www.dropbox.com/s/6ic2ev6wr2maaax/12.%20TT2_Chapter_11_Toolbar_and_Navigation_Bar.pdf?dl=0)
 * [Manual view](https://www.dropbox.com/s/5se1l5zrrd55lg3/13.%20TT2_Chapter_12_Manual_View.pdf?dl=0)
 * [Pentaho Data Integration](pentaho-data-integration)
+* [Apache superset](superset)
 
 # HRIS module from Zaien
 
