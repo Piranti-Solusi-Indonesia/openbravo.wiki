@@ -53,8 +53,13 @@
 * [Web service](https://www.dropbox.com/s/rebndzmqvpaq65u/11.%20TT2_Chapter_10_Webservices.pdf?dl=0)
 * [Navigation and toolbar](https://www.dropbox.com/s/6ic2ev6wr2maaax/12.%20TT2_Chapter_11_Toolbar_and_Navigation_Bar.pdf?dl=0)
 * [Manual view](https://www.dropbox.com/s/5se1l5zrrd55lg3/13.%20TT2_Chapter_12_Manual_View.pdf?dl=0)
+
+# Aplikasi external pendukung Openbravo
 * [Pentaho Data Integration](pentaho-data-integration)
 * [Apache superset](Reporting-menggunakan-Apache-Superset)
+
+# Link-link menarik untuk pengembangan Openbravo
+* [Mengirim email menggunakan custom java code](http://wiki.openbravo.com/wiki/How_to_send_emails_on_events). Wiki page ini menunjukkan cara membuat business event handler yang bisa mengirim email. Namun demikian, konsep yang sama bisa diterapkan untuk artefak yang lain, misalnya DAL based process yang bisa berupa button atau background process.
 
 # HRIS module from Zaien
 
