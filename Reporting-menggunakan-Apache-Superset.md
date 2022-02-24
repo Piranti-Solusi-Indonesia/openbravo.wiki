@@ -35,4 +35,6 @@ Pembuatan chart bisa diulang untuk chart-chart yang lain, dan ditambahkan ke das
 
 ![two charts dashboard](https://drive.google.com/uc?export=view&id=1IEVoB0ZjXr7CuPgDsgBDvACiA4VnsdDc)
 
-Di bagian kanan atas ada link untuk edit dashboard, kita bisa mengatur layout dashboard tersebut.
+Di bagian kanan atas ada link untuk edit dashboard, kita bisa mengatur layout dashboard tersebut. Berikut contoh dashboard dengan layout beberapa row dan column:
+
+![two rows dashboard](https://drive.google.com/uc?export=view&id=1irNxcu540DHqvJvZ2bTDSjbv9LjCWMfW)
