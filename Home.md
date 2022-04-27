@@ -13,14 +13,14 @@
 | ----------- | ------- | ------- | ------- | ------- | ------- |
 | 15-02-2022  | 14.15 WITA | 15.00 WITA | 45 min | wilbert, jan | <ul><li>Perhitungan nominal Pph21 menggunakan [modul penghitung pajak](https://gitlab.com/zaienaji/payroll).</li><li> Modul Pph21 belum termasuk csv untuk lapor pajak dan cetak SPT.</li><li> Informasi tambahan pada karyawan dibuat menggunakan attribute set.</li><li> Import data menggunakan [Pentaho Data Integration](pentaho-data-integration)</li><ul> |
 | 16-02-2022  | 10.45 WITA   | 12.00 WITA   | 1 jam 15 min   | Punawarman, Wilbert   | Pengenalan apache superset   |
-| <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
 
 ### Minggu 2
 
 | Tanggal     | Jam Mulai | Jam Selesai | Durasi | Peserta | Catatan |
 | ----------- | ------- | ------- | ------- | ------- | ------- |
-| <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
-| <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
+| 13-04-2022  | 16.00 WITA | 17.00 WITA | 60 min | wilbert, jan | demo implementasi pph21 |
+| 19-04-2022  | 16.00 WITA | 17.30 WITA | 90 min | wilbert, jan | demo implementasi pph21 |
+| 27-04-2022  | 15.00 WITA   | 16.00 WITA   | 1 jam   | Wilbert   | pull repo dan compile   |
 | <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
 
 ### Minggu 3
