@@ -27,7 +27,7 @@
 
 | Tanggal     | Jam Mulai | Jam Selesai | Durasi | Peserta | Catatan |
 | ----------- | ------- | ------- | ------- | ------- | ------- |
-| <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
+| 27-04-2022  | 15.00 WITA   | 16.00 WITA   | 1 jam   | Wilbert   | pull repo dan compile   |
 | <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
 | <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
 
