@@ -20,8 +20,6 @@
 | ----------- | ------- | ------- | ------- | ------- | ------- |
 | 13-04-2022  | 16.00 WITA | 17.00 WITA | 60 min | wilbert, jan | demo implementasi pph21 |
 | 19-04-2022  | 16.00 WITA | 17.30 WITA | 90 min | wilbert, jan | demo implementasi pph21 |
-| 27-04-2022  | 15.00 WITA   | 16.00 WITA   | 1 jam   | Wilbert   | pull repo dan compile   |
-| <TBD>  | <TBD>   | <TBD>   | <TBD>   | <TBD>   | <TBD>   |
 
 ### Minggu 3
 
