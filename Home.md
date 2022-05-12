@@ -3,7 +3,7 @@
 ## Pelatihan
 | Tanggal     | Peserta | Catatan |
 | ----------- | ------- | ------- |
-| 14-02-2022 start 11.30 WITA, break 13.30-14.30 WITA, end 18.00 WITA  | Jan, Wilbert, William   | ip server 206.189.145.0:8080 username: psiadmin password: Aqua12345Aqua alternative ip server fisik: http://202.59.169.83:8090/openbravo/  |
+| 14-02-2022 start 11.30 WITA, break 13.30-14.30 WITA, end 18.00 WITA  | Jan, Wilbert, William   | server fisik: http://202.59.169.83:8090/openbravo/ username Openbravo password openbravo |
 
 ## Sesi telekonferensi diskusi teknis
 
