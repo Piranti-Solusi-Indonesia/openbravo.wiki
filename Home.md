@@ -1,5 +1,10 @@
 # Daftar hadir training dan diskusi teknis
 
+## Development environment
+* ip: 202.59.169.83
+* ssh user: administrator 
+* password: 4dm1n@bhm2022
+
 ## Pelatihan
 | Tanggal     | Peserta | Catatan |
 | ----------- | ------- | ------- |
